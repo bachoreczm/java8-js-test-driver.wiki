@@ -37,4 +37,4 @@ public class SimpleTest {
 If your tests run successfully, you will get the empty string as result. If not, you'll get the stacktraces.
 
 The runtestsAndGetErrors function can get the source files names.
-<code>runtestsAndGetErrors(testFile, srcFile1, srcFile2)</code>
+<code>runtestsAndGetErrors(testFile, srcFile1, srcFile2, ...)</code>
