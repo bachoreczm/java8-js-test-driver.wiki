@@ -1,4 +1,3 @@
-##Assertations
 ###assertTrue(condition)
 Fails, if the condition is false.
 ###assertFalse(condition)
