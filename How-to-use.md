@@ -2,7 +2,8 @@ Call the 'JsTester' (jstester package) class 'runtestsAndGetErrors' function.
 
 Your js files must be on classpath (e.g. in the resources folder).
 
-###Example test_js.js file (e.g.: src/test/resources/javascript/test.js)
+Example test_js.js file (e.g.: src/test/resources/javascript/test.js):
+
 <pre>
 var ExampleTest = TestCase('ExampleTest');
 
@@ -11,7 +12,7 @@ ExampleTest.prototype.test = function() {
 };
 </pre>
 
-###Example SimpleTest.java file
+Example SimpleTest.java file:
 
 <pre>
 import static jstester.JsTester.runtestsAndGetErrors;
@@ -32,3 +33,8 @@ public class SimpleTest {
   }
 }
 </pre>
+
+If your tests run successfully, you will get the empty string as result. If not, you'll get the stacktraces.
+
+The runtestsAndGetErrors function can get the source files names.
+<code>runtestsAndGetErrors(testFile, srcFile1, srcFile2)</code>
