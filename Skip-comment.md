@@ -1,0 +1,1 @@
+You can skip some test functions (whiches you don't want to run).
