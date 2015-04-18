@@ -7,7 +7,7 @@ Js test code:
 var LogTest = TestCase('LogTest');
 
 LogTest.prototype.testLog = function() {
-  console.log('this is a log message...');
+  <b>console.log('this is a log message...')</b>;
 };
 </pre>
 
@@ -19,6 +19,6 @@ public void testLog() throws IOException, ScriptException {
   JsTestPluginAggregator aggregator = JsTestPluginAggregator.empty();
   runTestsAndGetErrors(aggregator, testFile);
   String expected = "this is a log message...\n";
-  assertEquals(expected, aggregator.getDefault().getLog());
+  assertEquals(expected, <b>aggregator.getDefault().getLog()</b>);
 }
 </pre>
